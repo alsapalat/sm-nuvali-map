@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SM Nuvali</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<!-- MAP -->
+<section class="view" id="vMap" aria-label="Map">
+  <div id="map"></div><div class="flash" id="flash"></div>
+  <div class="mtop">
+    <div class="pill"><span class="mark ring"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 22s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12Zm0-9a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/></svg></span><span><b class="brandname">SM Nuvali</b><small id="floorname">Level 1</small></span></div>
+    <button class="scan" data-scan><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M8 12h8"/></svg><span>Scan QR</span></button>
+  </div>
+  <div class="rail"><nav class="floors" id="floors" aria-label="Floors"></nav><button class="zb" id="zin" aria-label="Zoom in">+</button><button class="zb" id="zout" aria-label="Zoom out">−</button><button class="zb" id="zfit" aria-label="Fit" style="font-size:16px">⤢</button></div>
+  <div class="mcard" id="mcard"></div>
+</section>
+<!-- SEARCH -->
+<section class="view panel" id="vSearch" aria-label="Search">
+  <div class="phead perf cove">
+    <div id="askS"></div>
+    <label class="sbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" autocomplete="off" placeholder="Search 276 stores, food, brands" aria-label="Search stores"><button class="x" id="qx" aria-label="Clear search">×</button></label>
+    <div class="bar"><div class="seg" id="mode" aria-label="What are you choosing"><button data-mode="to">Going to</button><button data-mode="from">I'm at</button></div><div class="seg vt" id="vt1" aria-label="Layout"></div></div>
+  </div>
+  <div class="wrap"><div class="chips" id="schips" style="margin-top:12px"></div><p class="count" id="scount"></p><div id="sres"></div></div>
+</section>
+<!-- STORES -->
+<section class="view panel" id="vStores" aria-label="Stores">
+  <div id="home"></div>
+  <div id="nest" hidden></div>
+</section>
+<nav class="dock" aria-label="Main"><div class="items"><button data-v="stores"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 9h16l-1.2-5H5.2Z"/><path d="M5 9v11h14V9M10 20v-6h4v6"/></svg>Stores</button><button data-v="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>Search</button><button data-v="map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3Z"/><path d="M9 3v15M15 6v15"/></svg>Map</button></div><button class="tog" aria-label="Show navigation" tabindex="-1" aria-hidden="true"></button></nav>
+<div class="scrim" id="scrim"></div>
+<section class="det" id="det" role="dialog" aria-modal="true" aria-label="Store"></section>
+<section class="prof" id="prof" role="dialog" aria-modal="true" aria-label="Store profile"></section>
+<div class="pact" id="pact"></div>
+<input type="file" id="qrFile" accept="image/*" capture="environment" hidden>
+<script src="js/store.js"></script>
+<script src="js/api.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

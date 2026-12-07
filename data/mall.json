@@ -1,0 +1,17 @@
+{
+ "name": "SM Nuvali",
+ "location": "Santa Rosa, Laguna",
+ "scale_m_per_px": 0.25,
+ "hero": "assets/hero-garden.webp",
+ "featured": [
+  "Uniqlo",
+  "IMAX",
+  "Toy Kingdom",
+  "Muji",
+  "Din Tai Fung",
+  "Fully Booked",
+  "Shake Shack",
+  "SM Store"
+ ],
+ "hero_credit": "\"Gardens by the Bay Cloud Forest\" by Mokkie, CC BY-SA 4.0, via Wikimedia Commons (cropped)"
+}

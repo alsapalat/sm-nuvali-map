@@ -1,0 +1,2215 @@
+[
+ {
+  "id": "LG-0",
+  "name": "Conti's",
+  "floor": "LG",
+  "x": 543,
+  "y": 784,
+  "cat": "dine"
+ },
+ {
+  "id": "LG-1",
+  "name": "BDO",
+  "floor": "LG",
+  "x": 606,
+  "y": 746,
+  "cat": "services"
+ },
+ {
+  "id": "LG-2",
+  "name": "Go Salad",
+  "floor": "LG",
+  "x": 673,
+  "y": 750,
+  "cat": "dine"
+ },
+ {
+  "id": "LG-3",
+  "name": "Keebs",
+  "floor": "LG",
+  "x": 707,
+  "y": 732,
+  "cat": "dine"
+ },
+ {
+  "id": "LG-4",
+  "name": "Brownies",
+  "floor": "LG",
+  "x": 736,
+  "y": 716,
+  "cat": "dine"
+ },
+ {
+  "id": "LG-5",
+  "name": "Eat Pizza",
+  "floor": "LG",
+  "x": 769,
+  "y": 698,
+  "cat": "dine"
+ },
+ {
+  "id": "LG-6",
+  "name": "Kenangan Coffee",
+  "floor": "LG",
+  "x": 802,
+  "y": 680,
+  "cat": "cafe"
+ },
+ {
+  "id": "LG-7",
+  "name": "Beard Papa's",
+  "floor": "LG",
+  "x": 830,
+  "y": 658,
+  "cat": "dine"
+ },
+ {
+  "id": "LG-8",
+  "name": "La Lola",
+  "floor": "LG",
+  "x": 857,
+  "y": 645,
+  "cat": "cafe"
+ },
+ {
+  "id": "LG-9",
+  "name": "Gyudonya",
+  "floor": "LG",
+  "x": 892,
+  "y": 625,
+  "cat": "dine"
+ },
+ {
+  "id": "LG-10",
+  "name": "Marugame Udon",
+  "floor": "LG",
+  "x": 930,
+  "y": 571,
+  "cat": "dine"
+ },
+ {
+  "id": "LG-11",
+  "name": "BreadTalk",
+  "floor": "LG",
+  "x": 983,
+  "y": 545,
+  "cat": "dine"
+ },
+ {
+  "id": "LG-12",
+  "name": "Nanyang",
+  "floor": "LG",
+  "x": 1011,
+  "y": 521,
+  "cat": "dine"
+ },
+ {
+  "id": "LG-13",
+  "name": "Rossini",
+  "floor": "LG",
+  "x": 1045,
+  "y": 512,
+  "cat": "dine"
+ },
+ {
+  "id": "LG-14",
+  "name": "Genki Sushi",
+  "floor": "LG",
+  "x": 1080,
+  "y": 494,
+  "cat": "dine"
+ },
+ {
+  "id": "LG-15",
+  "name": "Tenjin",
+  "floor": "LG",
+  "x": 1130,
+  "y": 463,
+  "cat": "dine"
+ },
+ {
+  "id": "LG-16",
+  "name": "Pancake House",
+  "floor": "LG",
+  "x": 1177,
+  "y": 437,
+  "cat": "dine"
+ },
+ {
+  "id": "LG-17",
+  "name": "Copalovora",
+  "floor": "LG",
+  "x": 1212,
+  "y": 437,
+  "cat": "dine"
+ },
+ {
+  "id": "LG-18",
+  "name": "Azela",
+  "floor": "LG",
+  "x": 1288,
+  "y": 385,
+  "cat": "dine"
+ },
+ {
+  "id": "LG-19",
+  "name": "Paul",
+  "floor": "LG",
+  "x": 1464,
+  "y": 310,
+  "cat": "cafe"
+ },
+ {
+  "id": "LG-20",
+  "name": "KFC",
+  "floor": "LG",
+  "x": 1512,
+  "y": 249,
+  "cat": "dine"
+ },
+ {
+  "id": "LG-21",
+  "name": "National Bookstore",
+  "floor": "LG",
+  "x": 1616,
+  "y": 204,
+  "cat": "lifestyle"
+ },
+ {
+  "id": "LG-22",
+  "name": "Chinabank",
+  "floor": "LG",
+  "x": 1779,
+  "y": 190,
+  "cat": "services"
+ },
+ {
+  "id": "LG-23",
+  "name": "Ace Hardware",
+  "floor": "LG",
+  "x": 1745,
+  "y": 320,
+  "cat": "home"
+ },
+ {
+  "id": "LG-24",
+  "name": "Pet Express",
+  "floor": "LG",
+  "x": 1622,
+  "y": 384,
+  "cat": "lifestyle"
+ },
+ {
+  "id": "LG-25",
+  "name": "SM Appliance Center",
+  "floor": "LG",
+  "x": 1533,
+  "y": 461,
+  "cat": "tech"
+ },
+ {
+  "id": "LG-26",
+  "name": "UCC",
+  "floor": "LG",
+  "x": 1456,
+  "y": 442,
+  "cat": "cafe"
+ },
+ {
+  "id": "LG-27",
+  "name": "Max's",
+  "floor": "LG",
+  "x": 1309,
+  "y": 535,
+  "cat": "dine"
+ },
+ {
+  "id": "LG-28",
+  "name": "Jollibee",
+  "floor": "LG",
+  "x": 1266,
+  "y": 579,
+  "cat": "dine"
+ },
+ {
+  "id": "LG-29",
+  "name": "Kenny Rogers",
+  "floor": "LG",
+  "x": 1206,
+  "y": 601,
+  "cat": "dine"
+ },
+ {
+  "id": "LG-30",
+  "name": "McDonald's",
+  "floor": "LG",
+  "x": 1140,
+  "y": 634,
+  "cat": "dine"
+ },
+ {
+  "id": "LG-31",
+  "name": "Yappari Steak House",
+  "floor": "LG",
+  "x": 1090,
+  "y": 662,
+  "cat": "dine"
+ },
+ {
+  "id": "LG-32",
+  "name": "Superbowl of China",
+  "floor": "LG",
+  "x": 1053,
+  "y": 678,
+  "cat": "dine"
+ },
+ {
+  "id": "LG-33",
+  "name": "Subway",
+  "floor": "LG",
+  "x": 1013,
+  "y": 671,
+  "cat": "dine"
+ },
+ {
+  "id": "LG-34",
+  "name": "BHC Chicken",
+  "floor": "LG",
+  "x": 982,
+  "y": 698,
+  "cat": "dine"
+ },
+ {
+  "id": "LG-35",
+  "name": "Chatime",
+  "floor": "LG",
+  "x": 948,
+  "y": 701,
+  "cat": "cafe"
+ },
+ {
+  "id": "LG-36",
+  "name": "LAC",
+  "floor": "LG",
+  "x": 902,
+  "y": 729,
+  "cat": "dine"
+ },
+ {
+  "id": "LG-37",
+  "name": "Cafe Barbera",
+  "floor": "LG",
+  "x": 876,
+  "y": 743,
+  "cat": "cafe"
+ },
+ {
+  "id": "LG-38",
+  "name": "SM Supermarket",
+  "floor": "LG",
+  "x": 720,
+  "y": 825,
+  "cat": "grocery"
+ },
+ {
+  "id": "LG-39",
+  "name": "BYD",
+  "floor": "LG",
+  "x": 394,
+  "y": 889,
+  "cat": "auto"
+ },
+ {
+  "id": "LG-40",
+  "name": "Denza",
+  "floor": "LG",
+  "x": 317,
+  "y": 931,
+  "cat": "auto"
+ },
+ {
+  "id": "LG-41",
+  "name": "Cafe",
+  "floor": "LG",
+  "x": 434,
+  "y": 966,
+  "cat": "cafe"
+ },
+ {
+  "id": "LG-42",
+  "name": "Bag of Beans",
+  "floor": "LG",
+  "x": 355,
+  "y": 1008,
+  "cat": "cafe"
+ },
+ {
+  "id": "LG-43",
+  "name": "Medical City",
+  "floor": "LG",
+  "x": 270,
+  "y": 1060,
+  "cat": "services"
+ },
+ {
+  "id": "L1-0",
+  "name": "GAOC",
+  "floor": "L1",
+  "x": 223,
+  "y": 1007,
+  "cat": "fashion"
+ },
+ {
+  "id": "L1-1",
+  "name": "Powerhouse Pilates",
+  "floor": "L1",
+  "x": 265,
+  "y": 966,
+  "cat": "wellness"
+ },
+ {
+  "id": "L1-2",
+  "name": "Dr. Stretch",
+  "floor": "L1",
+  "x": 270,
+  "y": 1060,
+  "cat": "wellness"
+ },
+ {
+  "id": "L1-3",
+  "name": "The Spa",
+  "floor": "L1",
+  "x": 318,
+  "y": 924,
+  "cat": "wellness"
+ },
+ {
+  "id": "L1-4",
+  "name": "Aivee Clinic",
+  "floor": "L1",
+  "x": 408,
+  "y": 883,
+  "cat": "wellness"
+ },
+ {
+  "id": "L1-5",
+  "name": "Sports Central",
+  "floor": "L1",
+  "x": 479,
+  "y": 833,
+  "cat": "sports"
+ },
+ {
+  "id": "L1-6",
+  "name": "ASICS",
+  "floor": "L1",
+  "x": 558,
+  "y": 796,
+  "cat": "sports"
+ },
+ {
+  "id": "L1-7",
+  "name": "Hoka",
+  "floor": "L1",
+  "x": 622,
+  "y": 769,
+  "cat": "sports"
+ },
+ {
+  "id": "L1-8",
+  "name": "New Balance",
+  "floor": "L1",
+  "x": 673,
+  "y": 736,
+  "cat": "sports"
+ },
+ {
+  "id": "L1-9",
+  "name": "Salomon",
+  "floor": "L1",
+  "x": 727,
+  "y": 702,
+  "cat": "sports"
+ },
+ {
+  "id": "L1-10",
+  "name": "Levi's",
+  "floor": "L1",
+  "x": 786,
+  "y": 670,
+  "cat": "fashion"
+ },
+ {
+  "id": "L1-11",
+  "name": "Birkenstock",
+  "floor": "L1",
+  "x": 822,
+  "y": 650,
+  "cat": "fashion"
+ },
+ {
+  "id": "L1-12",
+  "name": "Columbia",
+  "floor": "L1",
+  "x": 847,
+  "y": 643,
+  "cat": "sports"
+ },
+ {
+  "id": "L1-13",
+  "name": "Christy Ng",
+  "floor": "L1",
+  "x": 881,
+  "y": 607,
+  "cat": "fashion"
+ },
+ {
+  "id": "L1-14",
+  "name": "Bench",
+  "floor": "L1",
+  "x": 952,
+  "y": 576,
+  "cat": "fashion"
+ },
+ {
+  "id": "L1-15",
+  "name": "Penshoppe",
+  "floor": "L1",
+  "x": 1043,
+  "y": 533,
+  "cat": "fashion"
+ },
+ {
+  "id": "L1-16",
+  "name": "Heybo",
+  "floor": "L1",
+  "x": 1111,
+  "y": 497,
+  "cat": "dine"
+ },
+ {
+  "id": "L1-17",
+  "name": "Bread Ahead",
+  "floor": "L1",
+  "x": 1144,
+  "y": 470,
+  "cat": "cafe"
+ },
+ {
+  "id": "L1-18",
+  "name": "Shake Shack",
+  "floor": "L1",
+  "x": 1267,
+  "y": 407,
+  "cat": "dine"
+ },
+ {
+  "id": "L1-19",
+  "name": "Fred Perry",
+  "floor": "L1",
+  "x": 1325,
+  "y": 363,
+  "cat": "fashion"
+ },
+ {
+  "id": "L1-20",
+  "name": "Philip Stein",
+  "floor": "L1",
+  "x": 1357,
+  "y": 373,
+  "cat": "fashion"
+ },
+ {
+  "id": "L1-21",
+  "name": "Dyson",
+  "floor": "L1",
+  "x": 1363,
+  "y": 346,
+  "cat": "tech"
+ },
+ {
+  "id": "L1-22",
+  "name": "Aldo",
+  "floor": "L1",
+  "x": 1393,
+  "y": 356,
+  "cat": "fashion"
+ },
+ {
+  "id": "L1-23",
+  "name": "Pedro",
+  "floor": "L1",
+  "x": 1405,
+  "y": 325,
+  "cat": "fashion"
+ },
+ {
+  "id": "L1-24",
+  "name": "Pop Mart",
+  "floor": "L1",
+  "x": 1441,
+  "y": 328,
+  "cat": "lifestyle"
+ },
+ {
+  "id": "L1-25",
+  "name": "Charles & Keith",
+  "floor": "L1",
+  "x": 1465,
+  "y": 296,
+  "cat": "fashion"
+ },
+ {
+  "id": "L1-26",
+  "name": "Oysho",
+  "floor": "L1",
+  "x": 1564,
+  "y": 273,
+  "cat": "fashion"
+ },
+ {
+  "id": "L1-27",
+  "name": "Inditex (Zara)",
+  "floor": "L1",
+  "x": 1697,
+  "y": 241,
+  "cat": "fashion"
+ },
+ {
+  "id": "L1-28",
+  "name": "Dior",
+  "floor": "L1",
+  "x": 1550,
+  "y": 397,
+  "cat": "beauty"
+ },
+ {
+  "id": "L1-29",
+  "name": "Armani",
+  "floor": "L1",
+  "x": 1555,
+  "y": 422,
+  "cat": "fashion"
+ },
+ {
+  "id": "L1-30",
+  "name": "Jo Malone",
+  "floor": "L1",
+  "x": 1540,
+  "y": 442,
+  "cat": "beauty"
+ },
+ {
+  "id": "L1-31",
+  "name": "Prada Beauty",
+  "floor": "L1",
+  "x": 1582,
+  "y": 420,
+  "cat": "beauty"
+ },
+ {
+  "id": "L1-32",
+  "name": "Tommy Hilfiger",
+  "floor": "L1",
+  "x": 1606,
+  "y": 418,
+  "cat": "fashion"
+ },
+ {
+  "id": "L1-33",
+  "name": "Calvin Klein",
+  "floor": "L1",
+  "x": 1633,
+  "y": 421,
+  "cat": "fashion"
+ },
+ {
+  "id": "L1-34",
+  "name": "Charriol",
+  "floor": "L1",
+  "x": 1665,
+  "y": 431,
+  "cat": "fashion"
+ },
+ {
+  "id": "L1-35",
+  "name": "Lacoste",
+  "floor": "L1",
+  "x": 1690,
+  "y": 446,
+  "cat": "fashion"
+ },
+ {
+  "id": "L1-36",
+  "name": "Wolfgang",
+  "floor": "L1",
+  "x": 1740,
+  "y": 451,
+  "cat": "fashion"
+ },
+ {
+  "id": "L1-37",
+  "name": "Mango",
+  "floor": "L1",
+  "x": 1544,
+  "y": 500,
+  "cat": "fashion"
+ },
+ {
+  "id": "L1-38",
+  "name": "Girbaud",
+  "floor": "L1",
+  "x": 1544,
+  "y": 555,
+  "cat": "fashion"
+ },
+ {
+  "id": "L1-39",
+  "name": "Victoria's Secret",
+  "floor": "L1",
+  "x": 1514,
+  "y": 590,
+  "cat": "fashion"
+ },
+ {
+  "id": "L1-40",
+  "name": "SM Store",
+  "floor": "L1",
+  "x": 1498,
+  "y": 660,
+  "cat": "department",
+  "floors": [
+   "L1",
+   "L2"
+  ]
+ },
+ {
+  "id": "L1-41",
+  "name": "Bath and Body Works",
+  "floor": "L1",
+  "x": 1505,
+  "y": 737,
+  "cat": "beauty"
+ },
+ {
+  "id": "L1-42",
+  "name": "Lush",
+  "floor": "L1",
+  "x": 1499,
+  "y": 764,
+  "cat": "beauty"
+ },
+ {
+  "id": "L1-43",
+  "name": "MAC",
+  "floor": "L1",
+  "x": 1478,
+  "y": 781,
+  "cat": "beauty"
+ },
+ {
+  "id": "L1-44",
+  "name": "Maison Margiela",
+  "floor": "L1",
+  "x": 1470,
+  "y": 800,
+  "cat": "beauty"
+ },
+ {
+  "id": "L1-45",
+  "name": "GAP",
+  "floor": "L1",
+  "x": 1484,
+  "y": 846,
+  "cat": "fashion"
+ },
+ {
+  "id": "L1-46",
+  "name": "Healthy Options",
+  "floor": "L1",
+  "x": 1480,
+  "y": 906,
+  "cat": "grocery"
+ },
+ {
+  "id": "L1-47",
+  "name": "Muji",
+  "floor": "L1",
+  "x": 1496,
+  "y": 990,
+  "cat": "lifestyle"
+ },
+ {
+  "id": "L1-48",
+  "name": "Muji Cafe",
+  "floor": "L1",
+  "x": 1653,
+  "y": 1006,
+  "cat": "cafe"
+ },
+ {
+  "id": "L1-49",
+  "name": "Olive Garden",
+  "floor": "L1",
+  "x": 1418,
+  "y": 464,
+  "cat": "dine"
+ },
+ {
+  "id": "L1-50",
+  "name": "Tim Ho Wan",
+  "floor": "L1",
+  "x": 1333,
+  "y": 509,
+  "cat": "dine"
+ },
+ {
+  "id": "L1-51",
+  "name": "Wildflour",
+  "floor": "L1",
+  "x": 1279,
+  "y": 541,
+  "cat": "dine"
+ },
+ {
+  "id": "L1-52",
+  "name": "Longhorn",
+  "floor": "L1",
+  "x": 1419,
+  "y": 530,
+  "cat": "dine"
+ },
+ {
+  "id": "L1-53",
+  "name": "Some Thai",
+  "floor": "L1",
+  "x": 1405,
+  "y": 592,
+  "cat": "dine"
+ },
+ {
+  "id": "L1-54",
+  "name": "Standard Bread",
+  "floor": "L1",
+  "x": 1383,
+  "y": 701,
+  "cat": "cafe"
+ },
+ {
+  "id": "L1-55",
+  "name": "Mamou",
+  "floor": "L1",
+  "x": 1373,
+  "y": 762,
+  "cat": "dine"
+ },
+ {
+  "id": "L1-56",
+  "name": "Lazy Suzy",
+  "floor": "L1",
+  "x": 1356,
+  "y": 804,
+  "cat": "cafe"
+ },
+ {
+  "id": "L1-57",
+  "name": "Ooma",
+  "floor": "L1",
+  "x": 1350,
+  "y": 852,
+  "cat": "dine"
+ },
+ {
+  "id": "L1-58",
+  "name": "Manam",
+  "floor": "L1",
+  "x": 1284,
+  "y": 901,
+  "cat": "dine"
+ },
+ {
+  "id": "L1-59",
+  "name": "8 Cuts",
+  "floor": "L1",
+  "x": 1348,
+  "y": 898,
+  "cat": "dine"
+ },
+ {
+  "id": "L1-60",
+  "name": "Din Tai Fung",
+  "floor": "L1",
+  "x": 1301,
+  "y": 1022,
+  "cat": "dine"
+ },
+ {
+  "id": "L1-61",
+  "name": "Hoshino Coffee",
+  "floor": "L1",
+  "x": 1123,
+  "y": 1020,
+  "cat": "cafe"
+ },
+ {
+  "id": "L1-62",
+  "name": "Paris Baguette",
+  "floor": "L1",
+  "x": 1048,
+  "y": 1024,
+  "cat": "cafe"
+ },
+ {
+  "id": "L1-63",
+  "name": "Burnt Bean",
+  "floor": "L1",
+  "x": 998,
+  "y": 1020,
+  "cat": "cafe"
+ },
+ {
+  "id": "L1-64",
+  "name": "Hikiniku",
+  "floor": "L1",
+  "x": 947,
+  "y": 1021,
+  "cat": "dine"
+ },
+ {
+  "id": "L1-65",
+  "name": "Yabu",
+  "floor": "L1",
+  "x": 885,
+  "y": 1021,
+  "cat": "dine"
+ },
+ {
+  "id": "L1-66",
+  "name": "J.Co Reserve",
+  "floor": "L1",
+  "x": 798,
+  "y": 1016,
+  "cat": "cafe"
+ },
+ {
+  "id": "L1-67",
+  "name": "Paradise Dynasty",
+  "floor": "L1",
+  "x": 830,
+  "y": 907,
+  "cat": "dine"
+ },
+ {
+  "id": "L1-68",
+  "name": "Ramen Nagi",
+  "floor": "L1",
+  "x": 926,
+  "y": 911,
+  "cat": "dine"
+ },
+ {
+  "id": "L1-69",
+  "name": "George & Onie's",
+  "floor": "L1",
+  "x": 989,
+  "y": 906,
+  "cat": "dine"
+ },
+ {
+  "id": "L1-70",
+  "name": "Pedro the Grocer",
+  "floor": "L1",
+  "x": 1057,
+  "y": 891,
+  "cat": "dine"
+ },
+ {
+  "id": "L1-71",
+  "name": "Starbucks",
+  "floor": "L1",
+  "x": 1128,
+  "y": 897,
+  "cat": "cafe"
+ },
+ {
+  "id": "L1-72",
+  "name": "H Proper Coffee",
+  "floor": "L1",
+  "x": 996,
+  "y": 689,
+  "cat": "cafe"
+ },
+ {
+  "id": "L1-73",
+  "name": "San Gines",
+  "floor": "L1",
+  "x": 1036,
+  "y": 666,
+  "cat": "cafe"
+ },
+ {
+  "id": "L1-74",
+  "name": "Ramen Ron",
+  "floor": "L1",
+  "x": 1071,
+  "y": 650,
+  "cat": "dine"
+ },
+ {
+  "id": "L1-75",
+  "name": "A Mano",
+  "floor": "L1",
+  "x": 1109,
+  "y": 630,
+  "cat": "dine"
+ },
+ {
+  "id": "L1-76",
+  "name": "Yardstick",
+  "floor": "L1",
+  "x": 1145,
+  "y": 605,
+  "cat": "cafe"
+ },
+ {
+  "id": "L1-77",
+  "name": "Joel's Place",
+  "floor": "L1",
+  "x": 873,
+  "y": 748,
+  "cat": "dine"
+ },
+ {
+  "id": "L1-78",
+  "name": "Yakiniku Like",
+  "floor": "L1",
+  "x": 795,
+  "y": 791,
+  "cat": "dine"
+ },
+ {
+  "id": "L1-79",
+  "name": "Modern Fox",
+  "floor": "L1",
+  "x": 757,
+  "y": 811,
+  "cat": "dine"
+ },
+ {
+  "id": "L1-80",
+  "name": "Key Coffee",
+  "floor": "L1",
+  "x": 823,
+  "y": 848,
+  "cat": "cafe"
+ },
+ {
+  "id": "L1-81",
+  "name": "Uniqlo",
+  "floor": "L1",
+  "x": 681,
+  "y": 899,
+  "cat": "fashion"
+ },
+ {
+  "id": "L1-82",
+  "name": "New Era",
+  "floor": "L1",
+  "x": 573,
+  "y": 904,
+  "cat": "fashion"
+ },
+ {
+  "id": "L1-83",
+  "name": "Garmin",
+  "floor": "L1",
+  "x": 609,
+  "y": 889,
+  "cat": "tech"
+ },
+ {
+  "id": "L1-84",
+  "name": "Nike",
+  "floor": "L1",
+  "x": 532,
+  "y": 965,
+  "cat": "sports"
+ },
+ {
+  "id": "L1-85",
+  "name": "Adidas",
+  "floor": "L1",
+  "x": 469,
+  "y": 973,
+  "cat": "sports"
+ },
+ {
+  "id": "L1-86",
+  "name": "Oakley",
+  "floor": "L1",
+  "x": 412,
+  "y": 997,
+  "cat": "sports"
+ },
+ {
+  "id": "L1-87",
+  "name": "Puma",
+  "floor": "L1",
+  "x": 367,
+  "y": 1016,
+  "cat": "sports"
+ },
+ {
+  "id": "L2-0",
+  "name": "Mystery Manila",
+  "floor": "L2",
+  "x": 219,
+  "y": 1003,
+  "cat": "entertainment"
+ },
+ {
+  "id": "L2-1",
+  "name": "Nutrition Depot",
+  "floor": "L2",
+  "x": 252,
+  "y": 1043,
+  "cat": "wellness"
+ },
+ {
+  "id": "L2-2",
+  "name": "Kilos.ph",
+  "floor": "L2",
+  "x": 338,
+  "y": 1067,
+  "cat": "wellness"
+ },
+ {
+  "id": "L2-3",
+  "name": "Woods and Wonder",
+  "floor": "L2",
+  "x": 306,
+  "y": 928,
+  "cat": "lifestyle"
+ },
+ {
+  "id": "L2-4",
+  "name": "Goldilocks",
+  "floor": "L2",
+  "x": 389,
+  "y": 892,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-5",
+  "name": "Classic Savory",
+  "floor": "L2",
+  "x": 416,
+  "y": 865,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-6",
+  "name": "Salo Saya",
+  "floor": "L2",
+  "x": 459,
+  "y": 834,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-7",
+  "name": "Nabe",
+  "floor": "L2",
+  "x": 512,
+  "y": 812,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-8",
+  "name": "Potato Corner",
+  "floor": "L2",
+  "x": 555,
+  "y": 811,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-9",
+  "name": "Shakey's",
+  "floor": "L2",
+  "x": 563,
+  "y": 777,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-10",
+  "name": "Surplus",
+  "floor": "L2",
+  "x": 620,
+  "y": 750,
+  "cat": "fashion"
+ },
+ {
+  "id": "L2-11",
+  "name": "Happy Skin",
+  "floor": "L2",
+  "x": 672,
+  "y": 749,
+  "cat": "beauty"
+ },
+ {
+  "id": "L2-12",
+  "name": "Pacsafe",
+  "floor": "L2",
+  "x": 694,
+  "y": 730,
+  "cat": "fashion"
+ },
+ {
+  "id": "L2-13",
+  "name": "Flying Tiger",
+  "floor": "L2",
+  "x": 716,
+  "y": 701,
+  "cat": "lifestyle"
+ },
+ {
+  "id": "L2-14",
+  "name": "Crocs",
+  "floor": "L2",
+  "x": 759,
+  "y": 701,
+  "cat": "fashion"
+ },
+ {
+  "id": "L2-15",
+  "name": "BLK Cosmetics",
+  "floor": "L2",
+  "x": 795,
+  "y": 690,
+  "cat": "beauty"
+ },
+ {
+  "id": "L2-16",
+  "name": "Silverworks",
+  "floor": "L2",
+  "x": 812,
+  "y": 678,
+  "cat": "fashion"
+ },
+ {
+  "id": "L2-17",
+  "name": "Seiko Vision",
+  "floor": "L2",
+  "x": 842,
+  "y": 637,
+  "cat": "services"
+ },
+ {
+  "id": "L2-18",
+  "name": "Watsons",
+  "floor": "L2",
+  "x": 915,
+  "y": 585,
+  "cat": "beauty"
+ },
+ {
+  "id": "L2-19",
+  "name": "Bocu",
+  "floor": "L2",
+  "x": 987,
+  "y": 552,
+  "cat": "fashion"
+ },
+ {
+  "id": "L2-20",
+  "name": "OXGN",
+  "floor": "L2",
+  "x": 1009,
+  "y": 542,
+  "cat": "fashion"
+ },
+ {
+  "id": "L2-21",
+  "name": "Liafen",
+  "floor": "L2",
+  "x": 1031,
+  "y": 535,
+  "cat": "fashion"
+ },
+ {
+  "id": "L2-22",
+  "name": "Watch Republic",
+  "floor": "L2",
+  "x": 1061,
+  "y": 532,
+  "cat": "fashion"
+ },
+ {
+  "id": "L2-23",
+  "name": "Regatta",
+  "floor": "L2",
+  "x": 1110,
+  "y": 488,
+  "cat": "fashion"
+ },
+ {
+  "id": "L2-24",
+  "name": "Vision Express",
+  "floor": "L2",
+  "x": 1134,
+  "y": 466,
+  "cat": "services"
+ },
+ {
+  "id": "L2-25",
+  "name": "Sunnies Face",
+  "floor": "L2",
+  "x": 1166,
+  "y": 481,
+  "cat": "beauty"
+ },
+ {
+  "id": "L2-26",
+  "name": "Sunnies World",
+  "floor": "L2",
+  "x": 1166,
+  "y": 447,
+  "cat": "fashion"
+ },
+ {
+  "id": "L2-27",
+  "name": "Kultura",
+  "floor": "L2",
+  "x": 1237,
+  "y": 416,
+  "cat": "lifestyle"
+ },
+ {
+  "id": "L2-28",
+  "name": "Toy Kingdom",
+  "floor": "L2",
+  "x": 1344,
+  "y": 352,
+  "cat": "toys"
+ },
+ {
+  "id": "L2-29",
+  "name": "Photoline",
+  "floor": "L2",
+  "x": 1416,
+  "y": 340,
+  "cat": "tech"
+ },
+ {
+  "id": "L2-30",
+  "name": "Boss",
+  "floor": "L2",
+  "x": 1429,
+  "y": 323,
+  "cat": "fashion"
+ },
+ {
+  "id": "L2-31",
+  "name": "Henry's Camera",
+  "floor": "L2",
+  "x": 1445,
+  "y": 310,
+  "cat": "tech"
+ },
+ {
+  "id": "L2-32",
+  "name": "Insta360",
+  "floor": "L2",
+  "x": 1465,
+  "y": 305,
+  "cat": "tech"
+ },
+ {
+  "id": "L2-33",
+  "name": "JBL",
+  "floor": "L2",
+  "x": 1497,
+  "y": 296,
+  "cat": "tech"
+ },
+ {
+  "id": "L2-34",
+  "name": "Power Mac Center",
+  "floor": "L2",
+  "x": 1546,
+  "y": 276,
+  "cat": "tech"
+ },
+ {
+  "id": "L2-35",
+  "name": "Anker",
+  "floor": "L2",
+  "x": 1586,
+  "y": 278,
+  "cat": "tech"
+ },
+ {
+  "id": "L2-36",
+  "name": "Oppo",
+  "floor": "L2",
+  "x": 1601,
+  "y": 268,
+  "cat": "tech"
+ },
+ {
+  "id": "L2-37",
+  "name": "Honor",
+  "floor": "L2",
+  "x": 1619,
+  "y": 260,
+  "cat": "tech"
+ },
+ {
+  "id": "L2-38",
+  "name": "World of Fun",
+  "floor": "L2",
+  "x": 1697,
+  "y": 181,
+  "cat": "entertainment"
+ },
+ {
+  "id": "L2-39",
+  "name": "Quantum",
+  "floor": "L2",
+  "x": 1778,
+  "y": 173,
+  "cat": "entertainment"
+ },
+ {
+  "id": "L2-40",
+  "name": "Data Blitz",
+  "floor": "L2",
+  "x": 1759,
+  "y": 262,
+  "cat": "tech"
+ },
+ {
+  "id": "L2-41",
+  "name": "Aerophone",
+  "floor": "L2",
+  "x": 1754,
+  "y": 282,
+  "cat": "tech"
+ },
+ {
+  "id": "L2-42",
+  "name": "Cellboy",
+  "floor": "L2",
+  "x": 1755,
+  "y": 330,
+  "cat": "tech"
+ },
+ {
+  "id": "L2-43",
+  "name": "Lenovo",
+  "floor": "L2",
+  "x": 1748,
+  "y": 371,
+  "cat": "tech"
+ },
+ {
+  "id": "L2-44",
+  "name": "Digital Walker",
+  "floor": "L2",
+  "x": 1749,
+  "y": 398,
+  "cat": "tech"
+ },
+ {
+  "id": "L2-45",
+  "name": "PC Express",
+  "floor": "L2",
+  "x": 1700,
+  "y": 430,
+  "cat": "tech"
+ },
+ {
+  "id": "L2-46",
+  "name": "Silicon Valley",
+  "floor": "L2",
+  "x": 1665,
+  "y": 430,
+  "cat": "tech"
+ },
+ {
+  "id": "L2-47",
+  "name": "Realme",
+  "floor": "L2",
+  "x": 1645,
+  "y": 427,
+  "cat": "tech"
+ },
+ {
+  "id": "L2-48",
+  "name": "Sony",
+  "floor": "L2",
+  "x": 1625,
+  "y": 427,
+  "cat": "tech"
+ },
+ {
+  "id": "L2-49",
+  "name": "Xiaomi",
+  "floor": "L2",
+  "x": 1606,
+  "y": 417,
+  "cat": "tech"
+ },
+ {
+  "id": "L2-50",
+  "name": "Vivo",
+  "floor": "L2",
+  "x": 1590,
+  "y": 418,
+  "cat": "tech"
+ },
+ {
+  "id": "L2-51",
+  "name": "Huawei",
+  "floor": "L2",
+  "x": 1565,
+  "y": 412,
+  "cat": "tech"
+ },
+ {
+  "id": "L2-52",
+  "name": "Samsung",
+  "floor": "L2",
+  "x": 1543,
+  "y": 416,
+  "cat": "tech"
+ },
+ {
+  "id": "L2-53",
+  "name": "Citizen",
+  "floor": "L2",
+  "x": 1536,
+  "y": 461,
+  "cat": "fashion"
+ },
+ {
+  "id": "L2-54",
+  "name": "Seiko",
+  "floor": "L2",
+  "x": 1540,
+  "y": 485,
+  "cat": "fashion"
+ },
+ {
+  "id": "L2-55",
+  "name": "Karat World",
+  "floor": "L2",
+  "x": 1535,
+  "y": 517,
+  "cat": "fashion"
+ },
+ {
+  "id": "L2-56",
+  "name": "EO",
+  "floor": "L2",
+  "x": 1538,
+  "y": 551,
+  "cat": "services"
+ },
+ {
+  "id": "L2-57",
+  "name": "Giordano",
+  "floor": "L2",
+  "x": 1530,
+  "y": 577,
+  "cat": "fashion"
+ },
+ {
+  "id": "L2-58",
+  "name": "Plains & Prints",
+  "floor": "L2",
+  "x": 1527,
+  "y": 602,
+  "cat": "fashion"
+ },
+ {
+  "id": "L2-59",
+  "name": "SM Store",
+  "floor": "L2",
+  "x": 1500,
+  "y": 650,
+  "cat": "department",
+  "partOf": "L1-40"
+ },
+ {
+  "id": "L2-60",
+  "name": "Owndays",
+  "floor": "L2",
+  "x": 1505,
+  "y": 719,
+  "cat": "services"
+ },
+ {
+  "id": "L2-61",
+  "name": "Archives",
+  "floor": "L2",
+  "x": 1502,
+  "y": 749,
+  "cat": "home"
+ },
+ {
+  "id": "L2-62",
+  "name": "Ideal Vision",
+  "floor": "L2",
+  "x": 1488,
+  "y": 790,
+  "cat": "services"
+ },
+ {
+  "id": "L2-63",
+  "name": "Dr. Kong",
+  "floor": "L2",
+  "x": 1474,
+  "y": 833,
+  "cat": "fashion"
+ },
+ {
+  "id": "L2-64",
+  "name": "FitFlop",
+  "floor": "L2",
+  "x": 1472,
+  "y": 852,
+  "cat": "fashion"
+ },
+ {
+  "id": "L2-65",
+  "name": "Miniso",
+  "floor": "L2",
+  "x": 1491,
+  "y": 906,
+  "cat": "lifestyle"
+ },
+ {
+  "id": "L2-66",
+  "name": "Niu by Vikings",
+  "floor": "L2",
+  "x": 1481,
+  "y": 975,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-67",
+  "name": "Ono",
+  "floor": "L2",
+  "x": 1410,
+  "y": 443,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-68",
+  "name": "Purple Rice",
+  "floor": "L2",
+  "x": 1459,
+  "y": 440,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-69",
+  "name": "Yayoi Ken",
+  "floor": "L2",
+  "x": 1320,
+  "y": 489,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-70",
+  "name": "Lechoneria",
+  "floor": "L2",
+  "x": 1377,
+  "y": 486,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-71",
+  "name": "Golden Yolk",
+  "floor": "L2",
+  "x": 1260,
+  "y": 532,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-72",
+  "name": "Yakiniku King",
+  "floor": "L2",
+  "x": 1432,
+  "y": 509,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-73",
+  "name": "Inari Sushi",
+  "floor": "L2",
+  "x": 1418,
+  "y": 577,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-74",
+  "name": "Kyoto Slow Matcha",
+  "floor": "L2",
+  "x": 1410,
+  "y": 602,
+  "cat": "cafe"
+ },
+ {
+  "id": "L2-75",
+  "name": "Cafe Mary Grace",
+  "floor": "L2",
+  "x": 1400,
+  "y": 697,
+  "cat": "cafe"
+ },
+ {
+  "id": "L2-76",
+  "name": "Mesa",
+  "floor": "L2",
+  "x": 1388,
+  "y": 746,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-77",
+  "name": "Cinnabon",
+  "floor": "L2",
+  "x": 1391,
+  "y": 798,
+  "cat": "cafe"
+ },
+ {
+  "id": "L2-78",
+  "name": "Cyma",
+  "floor": "L2",
+  "x": 1365,
+  "y": 850,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-79",
+  "name": "Al Bacchio",
+  "floor": "L2",
+  "x": 1352,
+  "y": 886,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-80",
+  "name": "Lugang Cafe",
+  "floor": "L2",
+  "x": 1290,
+  "y": 906,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-81",
+  "name": "Cafe Kulture",
+  "floor": "L2",
+  "x": 1272,
+  "y": 1019,
+  "cat": "cafe"
+ },
+ {
+  "id": "L2-82",
+  "name": "Kurasu",
+  "floor": "L2",
+  "x": 1205,
+  "y": 1062,
+  "cat": "cafe"
+ },
+ {
+  "id": "L2-83",
+  "name": "Fully Booked",
+  "floor": "L2",
+  "x": 1109,
+  "y": 1019,
+  "cat": "lifestyle"
+ },
+ {
+  "id": "L2-84",
+  "name": "Toby's Sports",
+  "floor": "L2",
+  "x": 1052,
+  "y": 1033,
+  "cat": "sports"
+ },
+ {
+  "id": "L2-85",
+  "name": "Chris Sports",
+  "floor": "L2",
+  "x": 999,
+  "y": 1023,
+  "cat": "sports"
+ },
+ {
+  "id": "L2-86",
+  "name": "Decor",
+  "floor": "L2",
+  "x": 872,
+  "y": 1004,
+  "cat": "home"
+ },
+ {
+  "id": "L2-87",
+  "name": "Ikoka",
+  "floor": "L2",
+  "x": 1144,
+  "y": 591,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-88",
+  "name": "A1 Premium",
+  "floor": "L2",
+  "x": 1097,
+  "y": 618,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-89",
+  "name": "Crisostomo",
+  "floor": "L2",
+  "x": 998,
+  "y": 678,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-90",
+  "name": "Pizzulu",
+  "floor": "L2",
+  "x": 945,
+  "y": 711,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-91",
+  "name": "Famous Country Waffle",
+  "floor": "L2",
+  "x": 885,
+  "y": 737,
+  "cat": "cafe"
+ },
+ {
+  "id": "L2-92",
+  "name": "The Matcha Tokyo",
+  "floor": "L2",
+  "x": 806,
+  "y": 782,
+  "cat": "cafe"
+ },
+ {
+  "id": "L2-93",
+  "name": "Osteria",
+  "floor": "L2",
+  "x": 800,
+  "y": 909,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-94",
+  "name": "Mugen",
+  "floor": "L2",
+  "x": 869,
+  "y": 906,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-95",
+  "name": "Salon de Thé",
+  "floor": "L2",
+  "x": 915,
+  "y": 918,
+  "cat": "cafe"
+ },
+ {
+  "id": "L2-96",
+  "name": "Ponce",
+  "floor": "L2",
+  "x": 992,
+  "y": 907,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-97",
+  "name": "Chili's",
+  "floor": "L2",
+  "x": 1063,
+  "y": 895,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-98",
+  "name": "Nara Thai",
+  "floor": "L2",
+  "x": 1124,
+  "y": 906,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-99",
+  "name": "Gashapon Bandai",
+  "floor": "L2",
+  "x": 470,
+  "y": 960,
+  "cat": "toys"
+ },
+ {
+  "id": "L2-100",
+  "name": "Scratch Burger",
+  "floor": "L2",
+  "x": 512,
+  "y": 980,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-101",
+  "name": "Tickles",
+  "floor": "L2",
+  "x": 398,
+  "y": 981,
+  "cat": "toys"
+ },
+ {
+  "id": "L2-102",
+  "name": "Coco",
+  "floor": "L2",
+  "x": 628,
+  "y": 873,
+  "cat": "cafe"
+ },
+ {
+  "id": "L2-103",
+  "name": "Paper Moon",
+  "floor": "L2",
+  "x": 651,
+  "y": 858,
+  "cat": "cafe"
+ },
+ {
+  "id": "L2-104",
+  "name": "After Tree",
+  "floor": "L2",
+  "x": 585,
+  "y": 900,
+  "cat": "cafe"
+ },
+ {
+  "id": "L2-105",
+  "name": "Frankie's",
+  "floor": "L2",
+  "x": 665,
+  "y": 897,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-106",
+  "name": "Sizzling Plate",
+  "floor": "L2",
+  "x": 680,
+  "y": 866,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-107",
+  "name": "Satsuki",
+  "floor": "L2",
+  "x": 670,
+  "y": 838,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-108",
+  "name": "Cocina Lechonillo",
+  "floor": "L2",
+  "x": 638,
+  "y": 913,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-109",
+  "name": "Tuan Tuan",
+  "floor": "L2",
+  "x": 607,
+  "y": 927,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-110",
+  "name": "Sea Salt",
+  "floor": "L2",
+  "x": 582,
+  "y": 940,
+  "cat": "cafe"
+ },
+ {
+  "id": "L2-111",
+  "name": "Mono Beef Bar",
+  "floor": "L2",
+  "x": 628,
+  "y": 958,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-112",
+  "name": "Saboten Express",
+  "floor": "L2",
+  "x": 642,
+  "y": 983,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-113",
+  "name": "Little Bol",
+  "floor": "L2",
+  "x": 682,
+  "y": 978,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-114",
+  "name": "Sushi Nori",
+  "floor": "L2",
+  "x": 571,
+  "y": 1003,
+  "cat": "dine"
+ },
+ {
+  "id": "L2-115",
+  "name": "Flowerboy",
+  "floor": "L2",
+  "x": 609,
+  "y": 999,
+  "cat": "lifestyle"
+ },
+ {
+  "id": "L2-116",
+  "name": "Cha Tra Mue",
+  "floor": "L2",
+  "x": 556,
+  "y": 1018,
+  "cat": "cafe"
+ },
+ {
+  "id": "L2-117",
+  "name": "Carlitos Taqueria",
+  "floor": "L2",
+  "x": 701,
+  "y": 1018,
+  "cat": "dine"
+ },
+ {
+  "id": "L3-0",
+  "name": "SM Cinema 1",
+  "floor": "L3",
+  "x": 1535,
+  "y": 287,
+  "cat": "cinema"
+ },
+ {
+  "id": "L3-1",
+  "name": "SM Cinema 2",
+  "floor": "L3",
+  "x": 1614,
+  "y": 300,
+  "cat": "cinema"
+ },
+ {
+  "id": "L3-2",
+  "name": "Director's Club 1",
+  "floor": "L3",
+  "x": 1688,
+  "y": 312,
+  "cat": "cinema"
+ },
+ {
+  "id": "L3-3",
+  "name": "SM Cinema 4",
+  "floor": "L3",
+  "x": 1520,
+  "y": 373,
+  "cat": "cinema"
+ },
+ {
+  "id": "L3-4",
+  "name": "SM Cinema 3",
+  "floor": "L3",
+  "x": 1600,
+  "y": 385,
+  "cat": "cinema"
+ },
+ {
+  "id": "L3-5",
+  "name": "Director's Club 2",
+  "floor": "L3",
+  "x": 1672,
+  "y": 396,
+  "cat": "cinema"
+ },
+ {
+  "id": "L3-6",
+  "name": "IMAX",
+  "floor": "L3",
+  "x": 1518,
+  "y": 503,
+  "cat": "cinema"
+ },
+ {
+  "id": "L3-7",
+  "name": "Gong Cha",
+  "floor": "L3",
+  "x": 1404,
+  "y": 530,
+  "cat": "cafe"
+ },
+ {
+  "id": "L3-8",
+  "name": "Fantasy World",
+  "floor": "L3",
+  "x": 1420,
+  "y": 598,
+  "cat": "entertainment"
+ },
+ {
+  "id": "L3-9",
+  "name": "SMX Trade Hall",
+  "floor": "L3",
+  "x": 1380,
+  "y": 900,
+  "cat": "events"
+ },
+ {
+  "id": "L3-10",
+  "name": "Bee Choo Origins",
+  "floor": "L3",
+  "x": 1313,
+  "y": 465,
+  "cat": "wellness"
+ },
+ {
+  "id": "L3-11",
+  "name": "Brow Lounge",
+  "floor": "L3",
+  "x": 1313,
+  "y": 505,
+  "cat": "beauty"
+ },
+ {
+  "id": "L3-12",
+  "name": "Xia Head Spa",
+  "floor": "L3",
+  "x": 1297,
+  "y": 529,
+  "cat": "wellness"
+ },
+ {
+  "id": "L3-13",
+  "name": "Glosslab",
+  "floor": "L3",
+  "x": 1291,
+  "y": 553,
+  "cat": "beauty"
+ },
+ {
+  "id": "L3-14",
+  "name": "Ricky Reyes",
+  "floor": "L3",
+  "x": 1287,
+  "y": 578,
+  "cat": "beauty"
+ },
+ {
+  "id": "L3-15",
+  "name": "Maxiwax",
+  "floor": "L3",
+  "x": 1284,
+  "y": 603,
+  "cat": "beauty"
+ },
+ {
+  "id": "L3-16",
+  "name": "Bench Fix",
+  "floor": "L3",
+  "x": 1277,
+  "y": 634,
+  "cat": "beauty"
+ },
+ {
+  "id": "L3-17",
+  "name": "Revive Skin",
+  "floor": "L3",
+  "x": 1271,
+  "y": 668,
+  "cat": "beauty"
+ },
+ {
+  "id": "L3-18",
+  "name": "Salt & Stone Wellness Spa",
+  "floor": "L3",
+  "x": 1262,
+  "y": 704,
+  "cat": "wellness"
+ },
+ {
+  "id": "L3-19",
+  "name": "Bruno's Barbers",
+  "floor": "L3",
+  "x": 1256,
+  "y": 740,
+  "cat": "beauty"
+ },
+ {
+  "id": "L3-20",
+  "name": "Noontalk",
+  "floor": "L3",
+  "x": 1251,
+  "y": 768,
+  "cat": "beauty"
+ },
+ {
+  "id": "L3-21",
+  "name": "David's Salon",
+  "floor": "L3",
+  "x": 1247,
+  "y": 803,
+  "cat": "beauty"
+ },
+ {
+  "id": "L3-22",
+  "name": "Cuts 4 Tots",
+  "floor": "L3",
+  "x": 1249,
+  "y": 850,
+  "cat": "beauty"
+ },
+ {
+  "id": "L3-23",
+  "name": "Biovida",
+  "floor": "L3",
+  "x": 1220,
+  "y": 950,
+  "cat": "wellness"
+ },
+ {
+  "id": "L3-24",
+  "name": "Skin Station",
+  "floor": "L3",
+  "x": 1259,
+  "y": 1100,
+  "cat": "beauty"
+ },
+ {
+  "id": "L3-25",
+  "name": "Chapel",
+  "floor": "L3",
+  "x": 476,
+  "y": 907,
+  "cat": "services"
+ }
+]

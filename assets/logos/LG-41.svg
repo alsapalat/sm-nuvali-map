@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Cafe">
+<rect width="256" height="256" fill="#f6efe4"/>
+<text x="128" y="133.9" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="58" letter-spacing="0em" fill="#4e5b3a">Cafe</text>
+<path d="M98 157.9h60" stroke="#4e5b3a" stroke-width="2" stroke-linecap="round" opacity=".6"/>
+</svg>

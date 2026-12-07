@@ -1,0 +1,58 @@
+[
+ {
+  "id": "LG",
+  "name": "Lower Ground",
+  "short": "LG",
+  "img": "assets/floors/LG-plan.webp",
+  "align": [
+   0.79252,
+   -0.00209,
+   127.5,
+   204.8
+  ],
+  "labels": "assets/floors/LG-labels.svg",
+  "vector": "assets/floors/LG.svg"
+ },
+ {
+  "id": "L1",
+  "name": "Level 1",
+  "short": "L1",
+  "img": "assets/floors/L1-plan.webp",
+  "align": [
+   0.96943,
+   0,
+   58.4,
+   35.7
+  ],
+  "labels": "assets/floors/L1-labels.svg",
+  "vector": "assets/floors/L1.svg"
+ },
+ {
+  "id": "L2",
+  "name": "Level 2",
+  "short": "L2",
+  "img": "assets/floors/L2-plan.webp",
+  "align": [
+   0.96695,
+   -0.00193,
+   58.8,
+   46
+  ],
+  "labels": "assets/floors/L2-labels.svg",
+  "vector": "assets/floors/L2.svg"
+ },
+ {
+  "id": "L3",
+  "name": "Level 3",
+  "short": "L3",
+  "img": "assets/floors/L3-plan.webp",
+  "align": [
+   0.84924,
+   -0.00629,
+   349.4,
+   116.6
+  ],
+  "labels": "assets/floors/L3-labels.svg",
+  "vector": "assets/floors/L3.svg"
+ }
+]

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Famous Country Waffle">
+<rect width="256" height="256" fill="#f6efe4"/>
+<text x="128" y="92.0" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="33.3" letter-spacing="0em" fill="#5b3a1e">Famous</text>
+<text x="128" y="128.0" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="33.3" letter-spacing="0em" fill="#5b3a1e">Country</text>
+<text x="128" y="164.0" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="33.3" letter-spacing="0em" fill="#5b3a1e">Waffle</text>
+<path d="M98 188.0h60" stroke="#5b3a1e" stroke-width="2" stroke-linecap="round" opacity=".6"/>
+</svg>

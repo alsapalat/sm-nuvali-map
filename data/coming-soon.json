@@ -1,0 +1,80 @@
+[
+ {
+  "id": "L1-901",
+  "name": "Kumo Kissa",
+  "floor": "L1",
+  "x": 1770,
+  "y": 340,
+  "cat": "cafe",
+  "soon": true,
+  "opens": "January 2027",
+  "blurb": "Japanese-style coffee house with hand-drip bars and soufflé pancakes.",
+  "kind": "store",
+  "sample": true
+ },
+ {
+  "id": "L1-902",
+  "name": "Linden & Loom",
+  "floor": "L1",
+  "x": 1210,
+  "y": 800,
+  "cat": "fashion",
+  "soon": true,
+  "opens": "February 2027",
+  "blurb": "Pop-up of linen basics and resort wear.",
+  "kind": "kiosk",
+  "sample": true
+ },
+ {
+  "id": "L2-901",
+  "name": "Pixel Forge",
+  "floor": "L2",
+  "x": 1335,
+  "y": 600,
+  "cat": "tech",
+  "soon": true,
+  "opens": "March 2027",
+  "blurb": "Gaming accessories, keyboards and a try-before-you-buy bar.",
+  "kind": "kiosk",
+  "sample": true
+ },
+ {
+  "id": "L2-902",
+  "name": "Bloom Apothecary",
+  "floor": "L2",
+  "x": 1140,
+  "y": 740,
+  "cat": "beauty",
+  "soon": true,
+  "opens": "Opening soon",
+  "blurb": "Plant-based skin care and refill station.",
+  "kind": "kiosk",
+  "sample": true
+ },
+ {
+  "id": "L3-901",
+  "name": "Skyline Climb",
+  "floor": "L3",
+  "x": 560,
+  "y": 725,
+  "cat": "entertainment",
+  "soon": true,
+  "opens": "April 2027",
+  "blurb": "Bouldering walls and kids’ climbing sessions on the deck.",
+  "kind": "store",
+  "sample": true
+ },
+ {
+  "id": "LG-901",
+  "name": "Tindahan Fresh",
+  "floor": "LG",
+  "x": 1385,
+  "y": 585,
+  "cat": "grocery",
+  "soon": true,
+  "opens": "January 2027",
+  "blurb": "Local produce and pasalubong counter.",
+  "kind": "kiosk",
+  "sample": true
+ }
+]
