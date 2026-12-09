@@ -59,6 +59,7 @@
 
   function route(G, fromStore, toStore, opts) {
     opts = opts || {};
+    const avoid = opts.any ? null : (opts.stepFree || opts.prefer === 'elevator') ? 'esc' : 'lift';
     const src = 'S:' + fromStore.id, dst = 'S:' + toStore.id;
     const dist = new Map([[src, 0]]), prev = new Map(), done = new Set();
     const open = [src];
@@ -68,14 +69,20 @@
       if (done.has(u)) continue; done.add(u);
       if (u === dst) break;
       for (const e of G.adj.get(u)) {
-        if (opts.stepFree && e.esc) continue;
+        // prefer 'escalator' (default): skip lifts; prefer 'elevator' (or legacy stepFree): skip escalators
+        if (avoid === 'esc' && e.esc) continue;
+        if (avoid === 'lift' && e.lift) continue;
         // a store node is only a start or end, never a shortcut
         if (G.N.get(e.to).kind === 'store' && e.to !== dst) continue;
         const nd = dist.get(u) + e.w;
         if (nd < (dist.has(e.to) ? dist.get(e.to) : Infinity)) { dist.set(e.to, nd); prev.set(e.to, { u, e }); open.push(e.to); }
       }
     }
-    if (!dist.has(dst)) { if (opts.stepFree) { const r = route(G, fromStore, toStore, {}); if (r) r.stepFreeFailed = true; return r; } return null; }
+    if (!dist.has(dst)) {
+      // the preferred connector can't make the trip on its own: fall back to whatever works
+      if (avoid) { const r = route(G, fromStore, toStore, { any: true }); if (r) { r.preferFailed = true; r.stepFreeFailed = avoid === 'esc'; } return r; }
+      return null;
+    }
     const path = [], via = [];
     for (let v = dst; v; v = prev.get(v) && prev.get(v).u) { path.unshift(v); via.unshift(prev.get(v) ? prev.get(v).e : null); }
     return describe(G, path, via, fromStore, toStore, dist.get(dst));
