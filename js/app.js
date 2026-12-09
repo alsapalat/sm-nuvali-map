@@ -16,7 +16,7 @@ const GROUPS = [
 const FEATURED = ['Uniqlo','IMAX','Toy Kingdom','Muji','Din Tai Fung','Fully Booked','Shake Shack','SM Store'];
 const TONES = {dine:'#a8562f',cafe:'#7a5524',fashion:'#2b2420',sports:'#1d6b52',tech:'#0b3d91',beauty:'#a0476b',wellness:'#4f7a6a',lifestyle:'#6c5a8f',home:'#6f6a3c',toys:'#c0682a',grocery:'#3f7a3a',department:'#0b3d91',services:'#55606e',entertainment:'#7b3fa0',cinema:'#241f44',events:'#55606e',auto:'#3a3f46'};
 const W = 2000, H = 1207;
-let D, G, floor = 'L1', from = null, to = null, R = null, stepIx = 0, stepFree = false, adv = false, cur = 'map', mode = 'to', layout = 'grid', sfilter = null, nest = null, nestFloor = null, fsort = 'az', detS = null, qrMsg = null, pending = false, changing = false;
+let D, G, floor = 'L1', from = null, to = null, R = null, stepIx = 0, preferLift = false, adv = false, cur = 'map', mode = 'to', layout = 'grid', sfilter = null, nest = null, nestFloor = null, fsort = 'az', detS = null, qrMsg = null, pending = false, changing = false;
 let view = {k: 1, x: 0, y: 0};
 const mem = {get(k){try{return JSON.parse(localStorage.getItem('mn-'+k))}catch(e){return null}},set(k,v){try{localStorage.setItem('mn-'+k,JSON.stringify(v))}catch(e){}}};
 /* adaptive footer: collapse after 40px of downward travel past 80px, expand after 22px upward or near the top */
@@ -57,7 +57,8 @@ function bestRoute(a, b, opt) {
   for (const x of a.partOf ? [a] : spots(a)) for (const y of spots(b)) {
     if (x.id === y.id) continue;
     const r = Nav.route(G, x, y, opt);
-    if (r && (!best || r.minutes < best.minutes || (r.minutes === best.minutes && r.metres < best.metres))) best = r;
+    // a route that keeps to the preferred connector beats a faster one that falls back
+    if (r && (!best || (!!r.preferFailed - !!best.preferFailed || r.minutes - best.minutes || r.metres - best.metres) < 0)) best = r;
   }
   return best;
 }
@@ -90,7 +91,7 @@ MallAPI.loadMall().then(() => {
   D = MallAPI.routingData(MallStore.get()); G = Nav.build(D); MallAPI.loadReviews().catch(() => {});
   const byId = id => D.stores.find(s => s.id === id);
   // every visit starts fresh: no origin, no route, map on L1 (a QR link #at-<id> still sets the origin)
-  from = null; to = null; floor = 'L1'; layout = mem.get('layout') || 'grid'; fsort = mem.get('fsort') || 'az';
+  from = null; to = null; floor = 'L1'; layout = mem.get('layout') || 'grid'; preferLift = !!mem.get('preferLift'); fsort = mem.get('fsort') || 'az';
   map.innerHTML = D.floors.map(f => `<svg class="lyr" data-l="${f.id}"><g class="vp"><g class="al" transform="matrix(${f.align[0]} ${f.align[1]} ${-f.align[1]} ${f.align[0]} ${f.align[2]} ${f.align[3]})"><g class="st">${staticHTML(f.id)}</g><g class="dy"></g></g></g></svg>`).join('');
   $('#floors').innerHTML = D.floors.slice().reverse().map(f => `<button data-f="${f.id}" aria-pressed="false" title="${esc(f.name)}">${esc(f.short)}</button>`).join('');
   q.placeholder = `Search ${LS().length} stores, food, brands`;
@@ -503,7 +504,7 @@ const ICON = {
 ICON['arrive-floor'] = ICON.straight;
 function compute() {
   R = null; stepIx = 0;
-  if (from && to && main(from).id !== main(to).id) R = bestRoute(from, to, {stepFree});
+  if (from && to && main(from).id !== main(to).id) R = bestRoute(from, to, { prefer: preferLift ? 'elevator' : 'escalator' });
   $$('#floors button').forEach(b => b.classList.toggle('on-route', !!R && R.floors.includes(b.dataset.f)));
   if (R) floor = R.steps[0].f; else if (from) floor = from.floor;
   if (cur === 'map') { renderCard(); setFloor(floor, true); }
@@ -516,10 +517,10 @@ function renderCard() {
     h += `<div class="sumrow"><span class="sum"><b>${R.minutes} min</b><span>${R.metres} m</span></span><div class="journey">${R.legs.map((l, i) => (i ? `<span class="via" title="${esc(l.enter.conn.name)}">${ICON[l.enter.conn.type]}</span>` : '') + `<button class="fp" data-fp="${l.f}" aria-current="${l.f === floor}">${esc(fl(l.f).short)}</button>`).join('')}</div></div>`;
     const nx = R.steps.find(s => (s.kind === 'escalator' || s.kind === 'elevator') && s.f === floor);
     h += `<p class="hint">${nx ? `Follow the line to the green tag, then take the ${esc(nx.kind)} ${nx.up ? 'up' : 'down'} to ${esc(fl(nx.to).short)}.` : `Follow the line to ${esc(to.name)}.`}</p>`;
+    h += `<div class="prefrow"><button class="chip lift" id="sf" role="switch" aria-checked="${preferLift}" aria-pressed="${preferLift}">${ICON.elevator}Prefer elevator</button><small>${preferLift ? 'For strollers and wheelchairs' : 'Using escalators'}</small></div>`;
+    if (R.preferFailed) h += `<p class="hint">${preferLift ? 'No elevator reaches this part of the mall, so this route uses an escalator.' : 'No escalator connects these floors here, so this route uses an elevator.'}</p>`;
     h += `<button class="adv" id="adv" aria-expanded="${adv}">${adv ? 'Hide' : 'Show'} step-by-step<span>${adv ? '−' : '+'}</span></button>`;
     if (adv) {
-      h += `<div style="margin-top:8px"><button class="chip" id="sf" aria-pressed="${stepFree}">Elevators only</button></div>`;
-      if (R.stepFreeFailed) h += `<p class="hint">No elevator reaches this part of the Lower Ground, so this route uses an escalator.</p>`;
       h += `<ol class="steps">${R.steps.map((s, i) => `<li data-step="${i}" aria-current="${i === stepIx}"><span class="ic ${s.kind === 'escalator' || s.kind === 'elevator' ? 'lv' : s.kind === 'end' ? 'end' : ''}">${ICON[s.kind] || ICON.straight}</span><span><span class="t">${esc(s.text)}</span><br><span class="s">${esc(s.sub)}</span></span></li>`).join('')}</ol>`;
     }
   } else if (from) {
@@ -532,7 +533,7 @@ function renderCard() {
 mcard.addEventListener('click', e => {
   const t = e.target;
   if (t.closest('#adv')) { adv = !adv; renderCard(); draw(); return; }
-  if (t.closest('#sf')) { stepFree = !stepFree; compute(); return; }
+  if (t.closest('#sf')) { preferLift = !preferLift; mem.set('preferLift', preferLift); compute(); return; }
   if (t.closest('[data-end]')) { to = null; adv = false; compute(); return; }
   const fp = t.closest('[data-fp]'); if (fp) { setFloor(fp.dataset.fp, true); return; }
   if (t.closest('[data-here]')) { askChangeFrom(); return; }
