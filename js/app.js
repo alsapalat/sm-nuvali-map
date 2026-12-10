@@ -66,6 +66,25 @@ const imgSrc = f => fl(f).img;
 /* ---------- reviews: one normalised record per store, one entry per source (see reviews_sync.mjs) ---------- */
 // set REV_API to the reviews_sync.mjs endpoint to go live; empty = bundled sample file
 const REV_API = '';
+/* "Report an issue" opens a Google Form in a new tab. Paste the form's pre-filled link here (Get pre-filled link,
+   answered with STORE and L1) and the store page fills in the store name and floor. A plain form link works too,
+   without the prefill. While REPORT_LINK is empty, the report links stay hidden. */
+const REPORT_LINK = 'https://docs.google.com/forms/d/1aFQspECdUKT5MxsoiANFqEx0ij_jRWOr9w9-fMhHgfU/viewform';
+const REPORT = (() => {
+  if (!REPORT_LINK) return null;
+  const u = new URL(REPORT_LINK), ids = {};
+  for (const [k, v] of u.searchParams) if (k.startsWith('entry.')) ids[v.trim().toUpperCase()] = k;
+  u.search = '';
+  return {form: u.href, store: ids.STORE, floor: ids.L1};
+})();
+function reportURL(s) {
+  if (!REPORT) return '';
+  const q = new URLSearchParams();
+  if (s && (REPORT.store || REPORT.floor)) { q.set('usp', 'pp_url'); if (REPORT.store) q.set(REPORT.store, s.name); if (REPORT.floor) q.set(REPORT.floor, s.floor); }
+  const qs = q.toString();
+  return REPORT.form + (qs ? '?' + qs : '');
+}
+const reportLink = (s, label, sub) => REPORT ? `<a class="rpt" href="${esc(reportURL(s))}" target="_blank" rel="noopener">${I('<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>')}<span><b>${esc(label)}</b><small>${esc(sub)}</small></span><span class="ext" aria-hidden="true">↗</span></a>` : '';
 let REV = null, profS = null, rvf = 'all', ratOpen = false, rvState = 'idle', rvAnim = false;
 MallStore.select(s => s.reviews, x => { REV = x; if (profS) renderProf(); });
 const SRC_TONE = {google: '#4a6fa5', tripadvisor: '#2f7a5b', shoppers: '#0b3d91'};
@@ -165,6 +184,7 @@ function renderHome() {
     ${D.stores.some(s => s.soon) ? `<h2 class="h">Coming soon</h2><p class="lede">New stores on the way.</p><div class="soonr">${D.stores.filter(s => s.soon).map(s => `<button class="sc2" data-store="${s.id}">${logo(s)}<b>${esc(s.name)}</b><small>Opens ${esc(s.opens.replace(/^Opening soon$/, 'soon'))} · ${esc(flS(s))}</small><p>${esc(s.blurb || '')}</p></button>`).join('')}</div>` : ''}
     <h2 class="h">By floor</h2><p class="lede">Every store, one level at a time.</p>
     <div class="flist">${D.floors.slice().reverse().map(f => { const l = LS().filter(s => onFloor(s, f.id)), pick = FEATURED.map(byName).filter(s => s && onFloor(s, f.id)).concat(l.filter(s => s.logo && !s.soon), l).filter((s, i, a) => a.indexOf(s) === i && !/^(SM Cinema|Director's Club|SM Store \(|Cafe$|Chapel|(SMX )?Trade Hall)/.test(s.name)).slice(0, 3); return `<button class="frow" data-flr="${f.id}"><i>${esc(f.short)}</i><span class="tx"><b>${esc(f.name)}</b><small>${l.length} stores · ${esc(pick.map(s => s.name).join(', '))}</small></span><span class="chev" aria-hidden="true">›</span></button>`; }).join('')}</div>
+    ${reportLink(null, 'Report an issue', 'Spotted something wrong in the map or a store listing?')}
     <p class="note">Store logos belong to their owners and come from open brand-icon sets. Some logos are stand-ins until official artwork is supplied. Banner photo: “Gardens by the Bay Cloud Forest” by Mokkie, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons; cropped.</p>
   </div>`;
   $('#home').hidden = !!nest;
@@ -254,6 +274,7 @@ function renderProf() {
   }
   if (like.length) h += `<section class="pcard"><h2>More ${esc(grp.name.toLowerCase())} nearby</h2><div class="near">${like.map(x => `<button data-store="${x.id}">${logo(x)}${esc(x.name)}<small>${esc(flS(x))}</small></button>`).join('')}</div></section>`;
   if (r && !s.soon) h += `<section class="pcard" id="previews">${reviewsHTML(r)}</section>`;
+  if (REPORT) h += `<section class="pcard prpt">${reportLink(s, 'Report an issue', `Wrong details for ${s.name}? Let us know.`)}</section>`;
   $('#prof').innerHTML = h;
   $('#pact').innerHTML = `<button class="btn p" data-pgo>${isFrom ? 'Show on map' : s.soon ? 'Show me where' : 'Take me there'}</button><button class="btn" data-phere ${isFrom ? 'disabled' : ''}>I'm in front of it</button>`;
 }
