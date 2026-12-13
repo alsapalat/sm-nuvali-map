@@ -16,7 +16,7 @@ const GROUPS = [
 const FEATURED = ['Uniqlo','IMAX','Toy Kingdom','Muji','Din Tai Fung','Fully Booked','Shake Shack','SM Store'];
 const TONES = {dine:'#a8562f',cafe:'#7a5524',fashion:'#2b2420',sports:'#1d6b52',tech:'#0b3d91',beauty:'#a0476b',wellness:'#4f7a6a',lifestyle:'#6c5a8f',home:'#6f6a3c',toys:'#c0682a',grocery:'#3f7a3a',department:'#0b3d91',services:'#55606e',entertainment:'#7b3fa0',cinema:'#241f44',events:'#55606e',auto:'#3a3f46'};
 const W = 2000, H = 1207;
-let D, G, floor = 'L1', from = null, to = null, R = null, stepIx = 0, preferLift = false, adv = false, cur = 'map', mode = 'to', layout = 'grid', sfilter = null, nest = null, nestFloor = null, fsort = 'az', detS = null, qrMsg = null, pending = false, changing = false;
+let D, G, floor = 'L1', from = null, to = null, R = null, stepIx = 0, preferLift = false, adv = false, cur = 'map', mode = 'to', layout = 'grid', sfilter = null, nest = null, nestFloor = null, fsort = 'az', detS = null, qrMsg = null, pending = false, changing = false, prevTo = null;
 let view = {k: 1, x: 0, y: 0};
 const mem = {get(k){try{return JSON.parse(localStorage.getItem('mn-'+k))}catch(e){return null}},set(k,v){try{localStorage.setItem('mn-'+k,JSON.stringify(v))}catch(e){}}};
 /* adaptive footer: collapse after 40px of downward travel past 80px, expand after 22px upward or near the top */
@@ -152,7 +152,8 @@ function renderSearch() {
   $$('#mode button').forEach(b => b.setAttribute('aria-pressed', b.dataset.mode === mode));
   $('#vt1').innerHTML = vtHTML();
   $('#askS').innerHTML = changing && mode === 'from' ? `<p class="ask"><b>Pick your new starting point.</b> Choose the store in front of you${to ? `, and we'll redo the route to ${esc(to.name)}` : ''}.${from ? ` <button class="lnk" data-keepfrom>Keep ${esc(from.name)}</button>` : ''}</p>`
-    : pending && mode === 'from' ? `<p class="ask">First, <b>which store is in front of you?</b> Then we'll take you to ${esc(to ? to.name : 'your pick')}.</p>` : '';
+    : pending && mode === 'from' ? `<p class="ask">First, <b>which store is in front of you?</b> Then we'll take you to ${esc(to ? to.name : 'your pick')}.</p>`
+    : mode === 'to' && offerPrev() ? `<p class="ask"><b>Made it to ${esc(prevTo.name)}?</b> Start your next route from there instead of ${esc(from.name)}. <button class="lnk" data-useprev>Start from ${esc(prevTo.name)}</button> · <button class="lnk" data-keepprev>Still at ${esc(from.name)}</button></p>` : '';
   q.placeholder = mode === 'from' ? 'Which store is in front of you?' : `Search ${LS().length} stores, food, brands`;
   $('#schips').innerHTML = GROUPS.map(g => `<button class="chip" data-sf="${g.id}" aria-pressed="${sfilter === g.id}">${esc(g.name)}</button>`).join('') + `<button class="chip" data-sf="soon" aria-pressed="${sfilter === 'soon'}">Coming soon</button>`;
   let arr;
@@ -289,10 +290,22 @@ $('#prof').addEventListener('click', e => {
 });
 $('#pact').onclick = e => {
   const s = profS; if (!s) return;
-  if (e.target.closest('[data-pgo]')) { closeProf(); if (from && from.id === s.id) { to = null; compute(); show('map'); return; } to = s; if (!from) { pending = true; mode = 'from'; q.value = ''; show('search'); setTimeout(() => q.focus(), 30); return; } compute(); show('map'); }
+  if (e.target.closest('[data-pgo]')) { closeProf(); if (from && from.id === s.id) { to = null; compute(); show('map'); return; } if (offerPrev() && main(prevTo).id !== main(s).id) { askPrev(s); return; } to = s; if (!from) { pending = true; mode = 'from'; q.value = ''; show('search'); setTimeout(() => q.focus(), 30); return; } compute(); show('map'); }
   if (e.target.closest('[data-phere]')) { closeProf(); setFrom(s); }
 };
 addEventListener('keydown', e => { if (e.key === 'Escape' && profS) closeProf(); });
+/* ---------- after a route A→B, the next search offers B as the new starting point ---------- */
+// prevTo is the last route's destination; it stays on offer until the person answers or picks a start themselves
+const offerPrev = () => prevTo && from && main(prevTo).id !== main(from).id && !changing && !pending ? prevTo : null;
+function usePrev() { from = prevTo; prevTo = null; if (to && main(to).id === main(from).id) to = null; compute(); }
+function askPrev(dest) {
+  const b = prevTo;
+  $('#det').innerHTML = `<span class="grab"></span><div class="dh">${logo(b)}<span><b>Made it to ${esc(b.name)}?</b><small>${esc(fl(b.floor).name)}</small></span></div>
+   <p class="chq">Start the route to ${esc(dest.name)} from ${esc(b.name)}, or from ${esc(from.name)} where you began?</p>
+   <div class="acts"><button class="btn p" data-prevyes="${dest.id}">Start from ${esc(b.name)}</button><button class="btn" data-prevno="${dest.id}">From ${esc(from.name)}</button></div>`;
+  $('#det').classList.add('on'); $('#scrim').classList.add('on');
+  setTimeout(() => $('#det [data-prevyes]').focus(), 60);
+}
 function routeMins(s) { const r = bestRoute(from, s, {}); return r ? `About ${r.minutes} min walk` : ''; }
 function closeDet() { $('#det').classList.remove('on'); $('#scrim').classList.remove('on'); }
 $('#scrim').onclick = closeDet;
@@ -301,6 +314,8 @@ $('#det').onclick = e => {
   if (e.target.closest('[data-imhere]')) { closeDet(); setFrom(detS); }
   if (e.target.closest('[data-chgfrom]')) { closeDet(); startChangeFrom(); }
   if (e.target.closest('[data-keep]')) closeDet();
+  const py = e.target.closest('[data-prevyes]'), pn = e.target.closest('[data-prevno]');
+  if (py || pn) { closeDet(); if (py) usePrev(); else prevTo = null; to = main(D.stores.find(s => s.id === (py || pn).dataset[py ? 'prevyes' : 'prevno'])); compute(); show('map'); }
 };
 // "You are here" (map pin, store page chip, map card): confirm, then pick a new origin in search
 function askChangeFrom() {
@@ -316,7 +331,7 @@ function startChangeFrom() {
   changing = true; pending = !!to; mode = 'from'; q.value = ''; show('search'); setTimeout(() => q.focus(), 30);
 }
 function setFrom(s) {
-  from = s; mode = 'to'; q.value = '';
+  from = s; mode = 'to'; q.value = ''; prevTo = null;
   if (to && to.id === s.id) to = null;
   compute();
   if (changing) { changing = false; pending = false; show('map'); return; }
@@ -332,6 +347,8 @@ document.addEventListener('click', e => {
   const sb = t.closest('[data-sub]'); if (sb) { nest.cat = sb.dataset.sub === 'all' ? null : sb.dataset.sub; renderNest(); return; }
   const fs = t.closest('[data-fsort]'); if (fs) { fsort = fs.dataset.fsort; mem.set('fsort', fsort); const y = $('#vStores').scrollTop; renderNest(); $('#vStores').scrollTop = y; return; }
   const nf = t.closest('[data-nf]'); if (nf) { nestFloor = nf.dataset.nf === 'all' ? null : nf.dataset.nf; renderNest(); return; }
+  if (t.closest('[data-useprev]')) { usePrev(); renderSearch(); return; }
+  if (t.closest('[data-keepprev]')) { prevTo = null; renderSearch(); return; }
   if (t.closest('[data-keepfrom]')) { changing = false; pending = false; mode = 'to'; show('map'); return; }
   if (t.closest('[data-setfrom]')) { mode = 'from'; q.value = ''; show('search'); setTimeout(() => q.focus(), 30); return; }
   if (t.closest('[data-scan]')) { $('#qrFile').click(); return; }
@@ -526,6 +543,7 @@ ICON['arrive-floor'] = ICON.straight;
 function compute() {
   R = null; stepIx = 0;
   if (from && to && main(from).id !== main(to).id) R = bestRoute(from, to, { prefer: preferLift ? 'elevator' : 'escalator' });
+  if (R) prevTo = main(to);
   $$('#floors button').forEach(b => b.classList.toggle('on-route', !!R && R.floors.includes(b.dataset.f)));
   if (R) floor = R.steps[0].f; else if (from) floor = from.floor;
   if (cur === 'map') { renderCard(); setFloor(floor, true); }
@@ -571,7 +589,7 @@ function routeBox(f) {
 /* ---------- QR entry: #at-<store id> sets where you are ---------- */
 function fromHash() {
   const h = location.hash.slice(1), m = h.match(/^at-([A-Z0-9]+-\d+)$/);
-  if (m) { const s = D.stores.find(x => x.id === m[1]); if (s) { from = s; to = null; qrMsg = s; compute(); show('map'); } return; }
+  if (m) { const s = D.stores.find(x => x.id === m[1]); if (s) { from = s; to = null; prevTo = null; qrMsg = s; compute(); show('map'); } return; }
   demo(h);
 }
 $('#qrFile').addEventListener('change', async e => {
