@@ -465,3 +465,5 @@ button.agg:hover .chev{background:#e6e9e1}
 .rpt .ext{color:var(--mute);font-size:16px}
 .wrap>.rpt{margin-top:26px;background:#fff;border-radius:20px;padding:14px 16px;box-shadow:0 0 0 1px var(--line)}
 .prpt{padding:14px 16px}
+.lnk.sub{display:block;margin-top:6px;color:var(--mute);font-weight:500;font-size:13px;text-decoration-color:rgb(0 0 0/.25)}
+.alt{margin:12px 0 0;text-align:center}.alt .lnk.sub{display:inline;margin:0}

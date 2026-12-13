@@ -153,7 +153,7 @@ function renderSearch() {
   $('#vt1').innerHTML = vtHTML();
   $('#askS').innerHTML = changing && mode === 'from' ? `<p class="ask"><b>Pick your new starting point.</b> Choose the store in front of you${to ? `, and we'll redo the route to ${esc(to.name)}` : ''}.${from ? ` <button class="lnk" data-keepfrom>Keep ${esc(from.name)}</button>` : ''}</p>`
     : pending && mode === 'from' ? `<p class="ask">First, <b>which store is in front of you?</b> Then we'll take you to ${esc(to ? to.name : 'your pick')}.</p>`
-    : mode === 'to' && offerPrev() ? `<p class="ask"><b>Made it to ${esc(prevTo.name)}?</b> Start your next route from there instead of ${esc(from.name)}. <button class="lnk" data-useprev>Start from ${esc(prevTo.name)}</button> · <button class="lnk" data-keepprev>Still at ${esc(from.name)}</button></p>` : '';
+    : mode === 'to' && offerPrev() ? `<p class="ask"><b>Made it to ${esc(prevTo.name)}?</b> Start your next route from there instead of ${esc(from.name)}. <button class="lnk" data-useprev>Start from ${esc(prevTo.name)}</button> · <button class="lnk" data-keepprev>Still at ${esc(from.name)}</button><button class="lnk sub" data-elseprev>Somewhere else?</button></p>` : '';
   q.placeholder = mode === 'from' ? 'Which store is in front of you?' : `Search ${LS().length} stores, food, brands`;
   $('#schips').innerHTML = GROUPS.map(g => `<button class="chip" data-sf="${g.id}" aria-pressed="${sfilter === g.id}">${esc(g.name)}</button>`).join('') + `<button class="chip" data-sf="soon" aria-pressed="${sfilter === 'soon'}">Coming soon</button>`;
   let arr;
@@ -302,7 +302,8 @@ function askPrev(dest) {
   const b = prevTo;
   $('#det').innerHTML = `<span class="grab"></span><div class="dh">${logo(b)}<span><b>Made it to ${esc(b.name)}?</b><small>${esc(fl(b.floor).name)}</small></span></div>
    <p class="chq">Start the route to ${esc(dest.name)} from ${esc(b.name)}, or from ${esc(from.name)} where you began?</p>
-   <div class="acts"><button class="btn p" data-prevyes="${dest.id}">Start from ${esc(b.name)}</button><button class="btn" data-prevno="${dest.id}">From ${esc(from.name)}</button></div>`;
+   <div class="acts"><button class="btn p" data-prevyes="${dest.id}">Start from ${esc(b.name)}</button><button class="btn" data-prevno="${dest.id}">From ${esc(from.name)}</button></div>
+   <p class="alt"><button class="lnk sub" data-prevelse="${dest.id}">Somewhere else? Search for where you are</button></p>`;
   $('#det').classList.add('on'); $('#scrim').classList.add('on');
   setTimeout(() => $('#det [data-prevyes]').focus(), 60);
 }
@@ -314,6 +315,7 @@ $('#det').onclick = e => {
   if (e.target.closest('[data-imhere]')) { closeDet(); setFrom(detS); }
   if (e.target.closest('[data-chgfrom]')) { closeDet(); startChangeFrom(); }
   if (e.target.closest('[data-keep]')) closeDet();
+  const pe = e.target.closest('[data-prevelse]'); if (pe) { closeDet(); prevTo = null; to = main(D.stores.find(s => s.id === pe.dataset.prevelse)); startChangeFrom(); return; }
   const py = e.target.closest('[data-prevyes]'), pn = e.target.closest('[data-prevno]');
   if (py || pn) { closeDet(); if (py) usePrev(); else prevTo = null; to = main(D.stores.find(s => s.id === (py || pn).dataset[py ? 'prevyes' : 'prevno'])); compute(); show('map'); }
 };
@@ -348,6 +350,7 @@ document.addEventListener('click', e => {
   const fs = t.closest('[data-fsort]'); if (fs) { fsort = fs.dataset.fsort; mem.set('fsort', fsort); const y = $('#vStores').scrollTop; renderNest(); $('#vStores').scrollTop = y; return; }
   const nf = t.closest('[data-nf]'); if (nf) { nestFloor = nf.dataset.nf === 'all' ? null : nf.dataset.nf; renderNest(); return; }
   if (t.closest('[data-useprev]')) { usePrev(); renderSearch(); return; }
+  if (t.closest('[data-elseprev]')) { prevTo = null; startChangeFrom(); return; }
   if (t.closest('[data-keepprev]')) { prevTo = null; renderSearch(); return; }
   if (t.closest('[data-keepfrom]')) { changing = false; pending = false; mode = 'to'; show('map'); return; }
   if (t.closest('[data-setfrom]')) { mode = 'from'; q.value = ''; show('search'); setTimeout(() => q.focus(), 30); return; }
